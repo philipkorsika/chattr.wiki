@@ -13,7 +13,7 @@ chattr is a deliberately hostile environment. The ability for users to add .css 
 
 The server should only relay messages between active clients. It is intended as a minimal, secure[0] core, and should rarely have new features added. 
 
-The default server at chattr.nz does not implement SSL so as not to provide the false impression of security. 
+The default server at http://chattr.nz/ does not implement SSL so as not to provide the false impression of security. 
 
 [0]: It has not undergone a proper security review. It is recommended it be run in a sandboxed environment. 
 

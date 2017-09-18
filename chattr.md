@@ -29,10 +29,10 @@ A limited backlog of messages is stored on the server per-room, and rooms are de
 ## Design
 chattr is intended to be minimalist. We attempt to keep the client (`static/room.html`) and server (`server.py`) each below 100 lines, although this goal is not always met. The intention is for users to customize their environments through the use of user-based "plugins" and room-based "decorations", some of which are hosted on the server by default, with others being hosted as static files on any network-accessible web server. As such, feature requests or patches for the core `room.html` client will not be accepted unless they are minimal hooks which enable implementing a feature as a plugin/decoration. 
 
-## Plugin Manager
+### Plugin Manager
 The plugin manager allows user-specific functionality to customise your client instance for your liking. This can be enabled on the home page of your instance. On the backend, this is just a cookie which stores a JSON list of .js URLs to be included on client start. The plugin name is automatically determined from the file's `basename`: for example, the Plugin Manager is itself a plugin, called `plugin-manager.js`!
 
-## Room Decorations
+### Room Decorations
 This feature is not implemented yet; the design needs to be thought through. The intention is to allow users to pin certain messages so they do not time out (this could also be implemented as a single modifiable "topic" message). These can be used for permanent customisations on a per-room basis (such as setting a background color, numbering lines, etc). 
 
 Note that this feature would require server-side changes, and as such needs serious consideration. 
